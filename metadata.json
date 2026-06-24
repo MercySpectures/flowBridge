@@ -1,0 +1,6 @@
+{
+  "name": "FlowBridge",
+  "description": "A Financial Operating System for Global MSMEs to bridge the credit gap through transaction-based underwriting, smart cross-border routing, and AI cash flow mentoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
